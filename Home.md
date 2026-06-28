@@ -10,3 +10,7 @@ while implementing features not yet present in official llama.cpp (which support
 
 
 **BEWARE:** My fork is likely to be buggy/unstable (but leave me a comment if you found it useful :) )
+
+----
+
+I am vibe coding often (while rarely also coding myself... nowadays manual edits are too expensive)
