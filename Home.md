@@ -14,3 +14,7 @@ while implementing features not yet present in official llama.cpp (which support
 ----
 
 I am vibe coding often (while rarely also coding myself... nowadays manual edits are too expensive)
+
+----
+
+Tools used: my own coder, claude, hermes, gemini, my own brain.
