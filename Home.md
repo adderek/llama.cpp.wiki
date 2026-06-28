@@ -9,7 +9,7 @@ with turboquant KV
 while implementing features not yet present in official llama.cpp (which supports many devices, tools and frameworks).
 
 
-**BEWARE:** My fork is likely to be buggy/unstable (but leave me a comment if you found it useful :) )
+**BEWARE:** My fork is likely to be buggy/unstable (but leave me a comment/star/watch if you found it useful :) )
 
 ----
 
