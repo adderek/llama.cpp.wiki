@@ -19,4 +19,4 @@ I am vibe coding often (while rarely also coding myself... nowadays manual edits
 
 Tools used: my own coder, claude, hermes, gemini, my own brain.
 Use my llama.cpp + owncoder **for fun**. To get useful agent use claude code, codex, grok build, hermes or other similar tools.
-Owncoder is unlike others: it does not aim at maximum productivity but rather at security.
+Owncoder is unlike others: it does not aim at maximum productivity but rather at security. owncoder comes in pair with llama.cpp to run models locally. It is meant as emergency option in case if other agents/models were no longer available.
